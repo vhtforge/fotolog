@@ -26,19 +26,35 @@ async function loadPhotos() {
       throw new Error("No photographs found.");
     }
 
-    // Newest photographs first
     photos.sort((a, b) => b.date.localeCompare(a.date));
 
-    currentPhoto = 0;
+    // Check whether a specific photo was selected from the archive
+    const params = new URLSearchParams(window.location.search);
+    const selectedImage = params.get("photo");
+
+    if (selectedImage) {
+      const selectedIndex = photos.findIndex(
+        photo => photo.image === selectedImage
+      );
+
+      if (selectedIndex !== -1) {
+        currentPhoto = selectedIndex;
+      }
+    }
+
     displayPhoto();
 
   } catch (error) {
     console.error(error);
+
     dateElement.textContent = "Fotolog";
     captionElement.textContent =
       "Unable to load photographs. Please check the photo catalog.";
+
     counterElement.textContent = "";
     imageElement.style.display = "none";
+    previousButton.disabled = true;
+    nextButton.disabled = true;
   }
 }
 
@@ -51,7 +67,6 @@ function displayPhoto() {
   imageElement.src = photo.image;
   imageElement.alt = photo.caption || "Fotolog photograph";
 
-  // Format date
   const date = new Date(photo.date + "T12:00:00");
 
   dateElement.textContent = date.toLocaleDateString("en-US", {
@@ -67,6 +82,12 @@ function displayPhoto() {
 
   previousButton.disabled = currentPhoto === 0;
   nextButton.disabled = currentPhoto === photos.length - 1;
+
+  // Keep the browser URL synchronized with the selected photograph
+  const url = new URL(window.location.href);
+  url.searchParams.set("photo", photo.image);
+
+  window.history.replaceState({}, "", url);
 }
 
 previousButton.addEventListener("click", () => {
@@ -83,6 +104,4 @@ nextButton.addEventListener("click", () => {
   }
 });
 
-// Start Fotolog
 loadPhotos();
-
