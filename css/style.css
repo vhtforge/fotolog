@@ -423,14 +423,95 @@ footer {
 
 
 /* =========================
-        X
+        FRIENDS PAGE
 ========================= */
 
+.friends-page {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.friends-intro {
+  text-align: center;
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid var(--border);
+}
+
+.friends-intro h2 {
+  color: var(--heading);
+  font-size: 20px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.friends-intro p {
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+.friends-note {
+  margin-top: 15px;
+  font-style: italic;
+}
+
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.friend-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  background: #101010;
+}
+
+.friend-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  font-size: 27px;
+}
+
+.friend-info h3 {
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: normal;
+  margin-bottom: 5px;
+}
+
+.friend-username {
+  color: var(--secondary);
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.friend-description {
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .friends-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
 
 
-
-
+/* =========================
+        X
+========================= */
 
 
 /* =========================
