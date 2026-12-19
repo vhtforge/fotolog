@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Photo Archive | My Fotolog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <h1>Photo Archive</h1>
+    <p>MEMORIES THROUGH THE YEARS</p>
+  </header>
+
+  <nav class="main-nav">
+    <a href="index.html">HOME</a>
+    <a href="photos.html" class="active">PHOTOS</a>
+    <a href="about.html">ABOUT</a>
+    <a href="friends.html">FRIENDS</a>
+    <a href="guestbook.html">GUESTBOOK</a>
+  </nav>
+
+  <main class="fotolog-container">
+
+    <section class="archive-section">
+
+      <h2>Browse by year</h2>
+
+      <div id="year-navigation" class="year-navigation">
+        <p>Loading archive...</p>
+      </div>
+
+      <div class="archive-heading">
+        <h2 id="selected-year">All photographs</h2>
+        <p id="photo-total"></p>
+      </div>
+
+      <div id="photo-gallery" class="photo-gallery">
+        <p>Loading photographs...</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© My Fotolog · All memories reserved.</p>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+
+</body>
+</html>
