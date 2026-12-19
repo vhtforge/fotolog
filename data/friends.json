@@ -1,0 +1,50 @@
+[
+  {
+    "name": "The White Rabbit",
+    "username": "@runninglate",
+    "description": "Always late, always somewhere interesting.",
+    "icon": "🐇"
+  },
+  {
+    "name": "Cheshire Cat",
+    "username": "@vanishing_smile",
+    "description": "Here, there, and everywhere. Mostly nowhere.",
+    "icon": "😸"
+  },
+  {
+    "name": "Mad Hatter",
+    "username": "@hatters_diary",
+    "description": "Collecting hats, tea cups, and impossible ideas.",
+    "icon": "🎩"
+  },
+  {
+    "name": "Alice",
+    "username": "@curiouser",
+    "description": "Just a girl trying to make sense of Wonderland.",
+    "icon": "🗝️"
+  },
+  {
+    "name": "March Hare",
+    "username": "@mad_as_a_hare",
+    "description": "Tea time is all the time.",
+    "icon": "🐰"
+  },
+  {
+    "name": "The Dormouse",
+    "username": "@sleepy_mind",
+    "description": "Dreaming through most conversations.",
+    "icon": "💤"
+  },
+  {
+    "name": "The Caterpillar",
+    "username": "@who_are_you",
+    "description": "Searching for answers, preferably with a hookah and a little mystery.",
+    "icon": "🦋"
+  },
+  {
+    "name": "Queen of Hearts",
+    "username": "@off_with_their_heads",
+    "description": "A little dramatic. A little demanding. Entirely unforgettable.",
+    "icon": "♥️"
+  }
+]
