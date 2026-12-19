@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>My Fotolog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <h1>My Fotolog</h1>
+    <p>A little piece of my world.</p>
+  </header>
+
+  <nav class="main-nav">
+    <a href="index.html" class="active">HOME</a>
+    <a href="photos.html">PHOTOS</a>
+    <a href="about.html">ABOUT</a>
+    <a href="friends.html">FRIENDS</a>
+    <a href="guestbook.html">GUESTBOOK</a>
+  </nav>
+
+  <main class="fotolog-container">
+
+    <section class="photo-entry">
+
+      <p id="photo-date" class="photo-date">Loading date...</p>
+
+      <div class="photo-frame">
+        <img id="featured-photo" src="" alt="Fotolog photograph">
+      </div>
+
+      <p id="photo-caption" class="photo-caption">
+        Loading memory...
+      </p>
+
+      <div class="photo-navigation">
+        <button id="previous-photo">← Previous</button>
+        <span id="photo-counter"></span>
+        <button id="next-photo">Next →</button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© My Fotolog · All memories reserved.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>
