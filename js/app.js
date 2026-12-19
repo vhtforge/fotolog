@@ -31,7 +31,12 @@ async function loadPhotos() {
     // Check whether a specific photo was selected from the archive
     const params = new URLSearchParams(window.location.search);
     const selectedImage = params.get("photo");
+    const archiveReturn = document.getElementById("archive-return");
 
+    if (archiveReturn) {
+      archiveReturn.hidden = !selectedImage;
+    }
+    
     if (selectedImage) {
       const selectedIndex = photos.findIndex(
         photo => photo.image === selectedImage
