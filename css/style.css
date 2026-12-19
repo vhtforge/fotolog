@@ -1,1 +1,186 @@
 
+/* =========================
+   CLASSIC FOTOLOG THEME
+========================= */
+
+:root {
+  --background: #080808;
+  --heading: #9B8BAF;
+  --secondary: #A6A1AA;
+  --text: #F5F2F5;
+  --border: #655B70;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+.site-header {
+  text-align: center;
+  padding: 35px 15px 20px;
+}
+
+.site-header h1 {
+  color: var(--heading);
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+.site-header p {
+  color: var(--secondary);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+/* NAVIGATION */
+
+.main-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 13px 10px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.main-nav a {
+  color: var(--secondary);
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--heading);
+}
+
+/* MAIN CONTENT */
+
+.fotolog-container {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 0 15px;
+}
+
+.photo-entry {
+  text-align: center;
+}
+
+.photo-date {
+  color: var(--heading);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* PHOTO */
+
+.photo-frame {
+  display: inline-block;
+  max-width: 100%;
+  padding: 7px;
+  border: 1px solid var(--border);
+  background: #111;
+}
+
+.photo-frame img {
+  display: block;
+  max-width: 100%;
+  max-height: 600px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* CAPTION */
+
+.photo-caption {
+  color: var(--text);
+  font-size: 13px;
+  margin: 20px auto;
+}
+
+/* NAVIGATION BUTTONS */
+
+.photo-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.photo-navigation button {
+  background: transparent;
+  color: var(--secondary);
+  border: 1px solid var(--border);
+  padding: 7px 14px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.photo-navigation button:hover {
+  color: var(--heading);
+  border-color: var(--heading);
+}
+
+.photo-navigation button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+#photo-counter {
+  color: var(--secondary);
+  font-size: 11px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  color: var(--secondary);
+  font-size: 10px;
+  padding: 25px 10px;
+  margin-top: 50px;
+  border-top: 1px solid var(--border);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .site-header h1 {
+    font-size: 28px;
+  }
+
+  .main-nav {
+    gap: 15px;
+  }
+
+  .fotolog-container {
+    margin-top: 25px;
+  }
+
+  .photo-navigation {
+    gap: 12px;
+  }
+}
+
