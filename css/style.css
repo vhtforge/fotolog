@@ -517,9 +517,133 @@ footer {
 }
 
 /* =========================
-        X
+      GUESTBOOK PAGE
 ========================= */
 
+.guestbook-page {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.guestbook-intro {
+  text-align: center;
+  padding: 30px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.guestbook-intro h2,
+.guestbook-messages h2 {
+  color: var(--heading);
+  font-size: 20px;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.guestbook-intro p {
+  color: var(--secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.guestbook-button {
+  display: inline-block;
+  margin: 22px 0 12px;
+  padding: 11px 22px;
+  border: 1px solid var(--border);
+  color: var(--heading);
+  text-decoration: none;
+  font-size: 12px;
+  transition: background 0.2s;
+}
+
+.guestbook-button:hover {
+  background: #1b1720;
+}
+
+.guestbook-note {
+  font-size: 11px !important;
+  opacity: 0.7;
+}
+
+.guestbook-messages {
+  margin-top: 35px;
+}
+
+.guestbook-messages h2 {
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+#guestbook-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.guestbook-entry {
+  display: flex;
+  gap: 15px;
+  padding: 18px;
+  background: #101010;
+  border: 1px solid var(--border);
+}
+
+.guestbook-avatar {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  object-fit: cover;
+}
+
+.guestbook-entry-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.guestbook-entry-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.guestbook-entry-header a {
+  color: var(--heading);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.guestbook-entry-header a:hover {
+  text-decoration: underline;
+}
+
+.guestbook-date {
+  color: var(--secondary);
+  font-size: 10px;
+}
+
+.guestbook-message {
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .guestbook-entry {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .guestbook-avatar {
+    width: 38px;
+    height: 38px;
+  }
+}
 
 
 
