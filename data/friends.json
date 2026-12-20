@@ -1,17 +1,5 @@
 [
   {
-    "name": "The White Rabbit",
-    "username": "@runninglate",
-    "description": "Always late, always somewhere interesting.",
-    "icon": "🐇"
-  },
-  {
-    "name": "Cheshire Cat",
-    "username": "@vanishing_smile",
-    "description": "Here, there, and everywhere. Mostly nowhere.",
-    "icon": "😸"
-  },
-  {
     "name": "Mad Hatter",
     "username": "@hatters_diary",
     "description": "Collecting hats, tea cups, and impossible ideas.",
@@ -34,6 +22,18 @@
     "username": "@sleepy_mind",
     "description": "Dreaming through most conversations.",
     "icon": "💤"
+  },
+  {
+    "name": "The White Rabbit",
+    "username": "@runninglate",
+    "description": "Always late, always somewhere interesting.",
+    "icon": "🐇"
+  },
+  {
+    "name": "Cheshire Cat",
+    "username": "@vanishing_smile",
+    "description": "Here, there, and everywhere. Mostly nowhere.",
+    "icon": "😸"
   },
   {
     "name": "The Caterpillar",
