@@ -1,48 +1,18 @@
 [
   {
     "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Liz Cat.jpg",
-    "caption": "Liz Cat"
-  },
-  {
-    "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Jeremit@ Jr.JPG",
-    "caption": "Jeremit@ Jr"
-  },
-  {
-    "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Zoe and Micha!.jpg",
-    "caption": "Zoe and Micha!"
-  },
-  {
-    "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_The One and Only Ragnar.JPG",
-    "caption": "The One and Only Ragnar"
-  },
-  {
-    "date": "2007-07-07",
     "image": "assets/photos/2007/2007_07_07_Thomas O'Malley.jpg",
     "caption": "Thomas O'Malley"
   },
   {
     "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Mila.jpg",
-    "caption": "Mila"
+    "image": "assets/photos/2007/2007_07_07_Müller the Great.JPG",
+    "caption": "Müller the Great"
   },
   {
     "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Candace.JPG",
-    "caption": "Candace"
-  },
-  {
-    "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Buddies.JPG",
-    "caption": "Buddies"
-  },
-  {
-    "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_My Friends the Sad Horses.jpg",
-    "caption": "My Friends the Sad Horses"
+    "image": "assets/photos/2007/2007_07_07_Nala.jpg",
+    "caption": "Nala"
   },
   {
     "date": "2007-07-07",
@@ -56,8 +26,38 @@
   },
   {
     "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Jeremy.JPG",
-    "caption": "Jeremy"
+    "image": "assets/photos/2007/2007_07_07_Candace.JPG",
+    "caption": "Candace"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_Jeremit@ Jr.JPG",
+    "caption": "Jeremit@ Jr"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_Buddies.JPG",
+    "caption": "Buddies"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_Mila.jpg",
+    "caption": "Mila"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_Liz Cat.jpg",
+    "caption": "Liz Cat"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_The One and Only Ragnar.JPG",
+    "caption": "The One and Only Ragnar"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_My Friends the Sad Horses.jpg",
+    "caption": "My Friends the Sad Horses"
   },
   {
     "date": "2007-07-07",
@@ -66,17 +66,17 @@
   },
   {
     "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Nala.jpg",
-    "caption": "Nala"
-  },
-  {
-    "date": "2007-07-07",
-    "image": "assets/photos/2007/2007_07_07_Müller the Great.JPG",
-    "caption": "Müller the Great"
-  },
-  {
-    "date": "2007-07-07",
     "image": "assets/photos/2007/2007_07_07_Sweet Rajiv.JPG",
     "caption": "Sweet Rajiv"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_Jeremy.JPG",
+    "caption": "Jeremy"
+  },
+  {
+    "date": "2007-07-07",
+    "image": "assets/photos/2007/2007_07_07_Zoe and Micha!.jpg",
+    "caption": "Zoe and Micha!"
   }
 ]
