@@ -1,0 +1,114 @@
+name: Update Guestbook
+
+on:
+  discussion_comment:
+    types: [created]
+
+  workflow_dispatch:
+
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+  discussions: read
+
+jobs:
+  update-guestbook:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch guestbook comments
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          query = """
+          query {
+            repository(owner: "vhtforge", name: "fotolog") {
+              discussion(number: 1) {
+                comments(first: 100) {
+                  nodes {
+                    body
+                    createdAt
+                    author {
+                      login
+                      avatarUrl
+                      url
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+
+          request = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query}).encode(),
+              headers={
+                  "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "fotolog-guestbook"
+              }
+          )
+
+          with urllib.request.urlopen(request) as response:
+              result = json.load(response)
+
+          if "errors" in result:
+              raise RuntimeError(result["errors"])
+
+          discussion = result["data"]["repository"]["discussion"]
+
+          if discussion is None:
+              raise RuntimeError("Guestbook discussion #1 was not found.")
+
+          comments = discussion["comments"]["nodes"]
+
+          messages = []
+
+          for comment in comments:
+              author = comment.get("author") or {}
+
+              messages.append({
+                  "username": author.get("login") or "Unknown",
+                  "avatar": author.get("avatarUrl") or "",
+                  "url": author.get("url") or "",
+                  "message": comment.get("body") or "",
+                  "date": comment.get("createdAt") or ""
+              })
+
+          messages.sort(
+              key=lambda item: item["date"],
+              reverse=True
+          )
+
+          with open("data/guestbook.json", "w", encoding="utf-8") as file:
+              json.dump(messages[:10], file, ensure_ascii=False, indent=2)
+              file.write("\n")
+
+          print(f"Updated guestbook with {min(len(messages), 10)} messages.")
+          PY
+
+      - name: Commit updated guestbook
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/guestbook.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update guestbook messages"
+          fi
+
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
