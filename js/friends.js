@@ -1,5 +1,7 @@
 
 const FRIENDS_DATA = "data/friends.json";
+const FRIENDS_IMAGE_FOLDER = "assets/friends/";
+const IMAGE_FORMATS = ["jpg", "jpeg", "png", "webp", "gif"];
 
 const friendsList = document.getElementById("friends-list");
 
@@ -26,7 +28,44 @@ async function loadFriends() {
 
       const icon = document.createElement("div");
       icon.className = "friend-icon";
-      icon.textContent = friend.icon || "✧";
+
+      // Keep the emoji as the default fallback
+      const fallback = document.createElement("span");
+      fallback.textContent = friend.icon || "✧";
+      icon.appendChild(fallback);
+
+      // Extract the username without the @ symbol
+      const userId = (friend.username || "")
+        .replace(/^@/, "")
+        .trim();
+
+      // Look for a profile image using the username
+      if (/^[a-zA-Z0-9_-]+$/.test(userId)) {
+        const image = document.createElement("img");
+        let formatIndex = 0;
+
+        image.alt = `${friend.name} profile picture`;
+
+        image.onerror = () => {
+          formatIndex++;
+
+          if (formatIndex < IMAGE_FORMATS.length) {
+            image.src =
+              FRIENDS_IMAGE_FOLDER +
+              userId + "." +
+              IMAGE_FORMATS[formatIndex];
+          } else {
+            image.remove();
+          }
+        };
+
+        image.src =
+          FRIENDS_IMAGE_FOLDER +
+          userId + "." +
+          IMAGE_FORMATS[formatIndex];
+
+        icon.appendChild(image);
+      }
 
       const info = document.createElement("div");
       info.className = "friend-info";
@@ -54,7 +93,8 @@ async function loadFriends() {
 
   } catch (error) {
     console.error(error);
-    friendsList.textContent = "Could not find your friends. Try again later.";
+    friendsList.textContent =
+      "Could not find your friends. Try again later.";
   }
 }
 
