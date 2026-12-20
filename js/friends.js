@@ -45,7 +45,11 @@ async function loadFriends() {
         let formatIndex = 0;
 
         image.alt = `${friend.name} profile picture`;
-
+        
+        image.onload = () => {
+          fallback.style.display = "none";
+        };
+        
         image.onerror = () => {
           formatIndex++;
 
