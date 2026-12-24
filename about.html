@@ -58,9 +58,17 @@
         <p>2007</p>
       </section>
 
+
+
+
+
+      
       <!-- VISITOR MAP -->
       <section class="about-section visitor-map">
         <h2>◉ VISITORS</h2>
+        <p>Visitas vhtforge: <span id="contador-vhtforge">Cargando...</span></p>
+        <p>Visitas fotolog: <span id="contador-vhtforge-fotolog">Cargando...</span></p>
+        
         <script
           type="text/javascript"
           src="https://cdn.livetrafficfeed.com/static/revolver-maps/live.js?c=ffffff&amp;cw=6c4280&amp;l=0&amp;hi=10&amp;he=10&amp;root=1&amp;st=5&amp;s=200&amp;mv=436e410b8ca0d4b8"
@@ -72,7 +80,6 @@
           </a>
         </noscript>
       </section>
-
     </div>
 
     
@@ -88,5 +95,44 @@
   <script src="js/components.js"></script>
   <script src="js/about.js"></script>
 
+<!-- Cloudflare KV: Global visitor tracking (Read only script: GET) -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const sitios = [
+      { 
+        nombre: "vhtforge", 
+        url: "https://visitas.vhtforge.workers.dev/?site=vhtforge",
+        idElemento: "contador-vhtforge"
+      },
+      { 
+        nombre: "vhtforge-fotolog", 
+        url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-fotolog",
+        idElemento: "contador-vhtforge-fotolog"
+      }
+    ];
+
+    sitios.forEach(sitio => {
+      fetch(sitio.url) // Por defecto fetch usa el método GET
+        .then(res => {
+          if (!res.ok) throw new Error(`Código ${res.status}`);
+          return res.json();
+        })
+        .then(datos => {
+          const elemento = document.getElementById(sitio.idElemento);
+          if (elemento) {
+            elemento.textContent = datos.views;
+          }
+        })
+        .catch(err => {
+          console.error(`Error al leer visitas de ${sitio.nombre}:`, err);
+          const elemento = document.getElementById(sitio.idElemento);
+          if (elemento) elemento.textContent = "--";
+        });
+    });
+  });
+</script>
+
+
+  
 </body>
 </html>
