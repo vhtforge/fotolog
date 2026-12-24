@@ -76,8 +76,8 @@
             Free Maps
           </a>
         </noscript>
-        <p>Visitas vhtforge: <span id="contador-vhtforge">Cargando...</span></p>
-        <p>Visitas fotolog: <span id="contador-vhtforge-fotolog">Cargando...</span></p>
+        <p>VHTForge: <span id="contador-vhtforge">Cargando...</span>  Fotolog: <span id="contador-vhtforge-fotolog">Cargando...</span></p>
+        <p></p>
       </section>
     </div>
 
@@ -109,9 +109,8 @@
         idElemento: "contador-vhtforge-fotolog"
       }
     ];
-
     sitios.forEach(sitio => {
-      fetch(sitio.url) // Por defecto fetch usa el método GET
+      fetch(sitio.url)
         .then(res => {
           if (!res.ok) throw new Error(`Código ${res.status}`);
           return res.json();
