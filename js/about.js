@@ -1,5 +1,4 @@
 // Cloudflare KV: Global visitor tracking (Read only script: GET)
-  <script>
   document.addEventListener("DOMContentLoaded", () => {
     const sitios = [
       { 
@@ -32,4 +31,3 @@
         });
     });
   });
-</script>
