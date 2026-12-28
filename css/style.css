@@ -332,9 +332,7 @@ footer {
   padding: 0 20px;
 }
 
-/* GRID MAP - START */
-
-/* ABOUT + VISITOR MAP GRID */
+/* ABOUT MAP GRID - START */
 
 .about-grid {
   display: grid;
@@ -343,7 +341,7 @@ footer {
   gap: 15px;
   width: 100%;
   align-items: stretch;
-  grid-auto-flow: row
+  grid-auto-flow: row /* Place new items horizontally, then wrap to the next row */
 }
 
 /* VISITORS - Left column */
@@ -388,8 +386,7 @@ footer {
     grid-row: auto;
   }
 }
-
-/* GRID MAP END */
+/* ABOUT MAP GRID - END */
 
 
 
