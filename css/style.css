@@ -367,7 +367,7 @@ footer {
 /* Remove individual margins inside the grid */
 
 .about-visitor-grid > .about-section {
-  margin-bottom: 0;
+  margin-bottom: 28px;
 }
 
 /* Mobile */
@@ -699,10 +699,3 @@ footer {
     height: 38px;
   }
 }
-
-
-
-
-/* =========================
-        X
-========================= */
