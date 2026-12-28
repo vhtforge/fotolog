@@ -336,53 +336,54 @@ footer {
 
 /* ABOUT + VISITOR MAP GRID */
 
-.about-visitor-grid {
+.about-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   grid-template-rows: repeat(3, auto);
   gap: 15px;
   width: 100%;
   align-items: stretch;
+  grid-auto-flow: row
 }
 
 /* VISITORS - Left column */
-.about-visitor-grid > section:nth-child(1) {
+.about-grid > section:nth-child(1) {
   grid-column: 1;
   grid-row: 1 / 4;
 }
 
 /* ABOUT - Right column */
-.about-visitor-grid > section:nth-child(2) {
+.about-grid > section:nth-child(2) {
   grid-column: 2;
   grid-row: 1;
 }
 
 /* LIKES - Right column */
-.about-visitor-grid > section:nth-child(3) {
+.about-grid > section:nth-child(3) {
   grid-column: 2;
   grid-row: 2;
 }
 
 /* DISLIKES - Right column */
-.about-visitor-grid > section:nth-child(4) {
+.about-grid > section:nth-child(4) {
   grid-column: 2;
   grid-row: 3;
 }
 
 /* individual margins */
-.about-visitor-grid > .about-section {
+.about-grid > .about-section {
   margin-bottom: 30;
 }
 
 /* MOBILE */
 
 @media (max-width: 600px) {
-  .about-visitor-grid {
+  .about-grid {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
   }
 
-  .about-visitor-grid > section {
+  .about-grid > section {
     grid-column: 1;
     grid-row: auto;
   }
