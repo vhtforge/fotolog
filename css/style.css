@@ -339,35 +339,44 @@ footer {
 .about-visitor-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: repeat(3, auto);
   grid-template-areas:
-    "about visitors"
-    "likes visitors"
-    "dislikes visitors";
+    "visitors about"
+    "visitors likes"
+    "visitors dislikes";
   gap: 15px;
   width: 100%;
   align-items: stretch;
 }
 
-.about-visitor-grid > section:nth-child(1) {
-  grid-area: about;
-}
-
-.about-visitor-grid > section:nth-child(2) {
-  grid-area: likes;
-}
-
-.about-visitor-grid > section:nth-child(3) {
-  grid-area: dislikes;
-}
+/* VISITORS */
 
 .about-visitor-grid > .visitor-map {
   grid-area: visitors;
 }
 
-/* Remove individual margins inside the grid */
+/* ABOUT */
+
+.about-visitor-grid > section:nth-child(1) {
+  grid-area: about;
+}
+
+/* LIKES */
+
+.about-visitor-grid > section:nth-child(2) {
+  grid-area: likes;
+}
+
+/* DISLIKES */
+
+.about-visitor-grid > section:nth-child(3) {
+  grid-area: dislikes;
+}
+
+/* Remove individual margins */
 
 .about-visitor-grid > .about-section {
-  margin-bottom: 70px;
+  margin-bottom: 0;
 }
 
 /* Mobile */
@@ -376,13 +385,12 @@ footer {
   .about-visitor-grid {
     grid-template-columns: 1fr;
     grid-template-areas:
+      "visitors"
       "about"
       "likes"
-      "dislikes"
-      "visitors";
+      "dislikes";
   }
 }
-
 /* TEST TEST */
 
 
