@@ -332,6 +332,10 @@ footer {
   padding: 0 20px;
 }
 
+.visitor-counter {
+  color: #9B8BAF;
+}
+
 /* ABOUT MAP GRID - START */
 
 .about-grid {
