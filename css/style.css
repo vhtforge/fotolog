@@ -332,7 +332,7 @@ footer {
   padding: 0 20px;
 }
 
-/* TEST TRST */
+/* GRID MAP - START */
 
 /* ABOUT + VISITOR MAP GRID */
 
@@ -342,34 +342,35 @@ footer {
   grid-template-rows: repeat(3, auto);
   gap: 15px;
   width: 100%;
+  align-items: stretch;
 }
 
-/* VISITORS - Columna izquierda completa */
-
-.about-visitor-grid > section.visitor-map {
-  grid-column: 1 !important;
-  grid-row: 1 / 4 !important;
-}
-
-/* ABOUT - Derecha, fila 1 */
+/* VISITORS - Left column */
 
 .about-visitor-grid > section:nth-child(1) {
-  grid-column: 2 !important;
-  grid-row: 1 !important;
+  grid-column: 1;
+  grid-row: 1 / 4;
 }
 
-/* LIKES - Derecha, fila 2 */
+/* ABOUT - Right column */
 
 .about-visitor-grid > section:nth-child(2) {
-  grid-column: 2 !important;
-  grid-row: 2 !important;
+  grid-column: 2;
+  grid-row: 1;
 }
 
-/* DISLIKES - Derecha, fila 3 */
+/* LIKES - Right column */
 
 .about-visitor-grid > section:nth-child(3) {
-  grid-column: 2 !important;
-  grid-row: 3 !important;
+  grid-column: 2;
+  grid-row: 2;
+}
+
+/* DISLIKES - Right column */
+
+.about-visitor-grid > section:nth-child(4) {
+  grid-column: 2;
+  grid-row: 3;
 }
 
 /* Remove individual margins */
@@ -387,10 +388,12 @@ footer {
   }
 
   .about-visitor-grid > section {
-    grid-column: 1 !important;
-    grid-row: auto !important;
+    grid-column: 1;
+    grid-row: auto;
   }
-}/* TEST TEST */
+}
+
+/* GRID MAP END */
 
 
 
