@@ -332,6 +332,61 @@ footer {
   padding: 0 20px;
 }
 
+/* TEST TRST */
+
+/* ABOUT + VISITOR MAP GRID */
+
+.about-visitor-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    "about visitors"
+    "likes visitors"
+    "dislikes visitors";
+  gap: 15px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.about-visitor-grid > section:nth-child(1) {
+  grid-area: about;
+}
+
+.about-visitor-grid > section:nth-child(2) {
+  grid-area: likes;
+}
+
+.about-visitor-grid > section:nth-child(3) {
+  grid-area: dislikes;
+}
+
+.about-visitor-grid > .visitor-map {
+  grid-area: visitors;
+}
+
+/* Remove individual margins inside the grid */
+
+.about-visitor-grid > .about-section {
+  margin-bottom: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .about-visitor-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "about"
+      "likes"
+      "dislikes"
+      "visitors";
+  }
+}
+
+/* TEST TEST */
+
+
+
 .profile-intro {
   display: flex;
   align-items: center;
