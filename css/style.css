@@ -340,37 +340,36 @@ footer {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   grid-template-rows: repeat(3, auto);
-  grid-template-areas:
-    "visitors about"
-    "visitors likes"
-    "visitors dislikes";
   gap: 15px;
   width: 100%;
-  align-items: stretch;
 }
 
-/* VISITORS */
+/* VISITORS - Columna izquierda completa */
 
-.about-visitor-grid > .visitor-map {
-  grid-area: visitors;
+.about-visitor-grid > section.visitor-map {
+  grid-column: 1 !important;
+  grid-row: 1 / 4 !important;
 }
 
-/* ABOUT */
+/* ABOUT - Derecha, fila 1 */
 
 .about-visitor-grid > section:nth-child(1) {
-  grid-area: about;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
 }
 
-/* LIKES */
+/* LIKES - Derecha, fila 2 */
 
 .about-visitor-grid > section:nth-child(2) {
-  grid-area: likes;
+  grid-column: 2 !important;
+  grid-row: 2 !important;
 }
 
-/* DISLIKES */
+/* DISLIKES - Derecha, fila 3 */
 
 .about-visitor-grid > section:nth-child(3) {
-  grid-area: dislikes;
+  grid-column: 2 !important;
+  grid-row: 3 !important;
 }
 
 /* Remove individual margins */
@@ -379,19 +378,19 @@ footer {
   margin-bottom: 0;
 }
 
-/* Mobile */
+/* MOBILE */
 
 @media (max-width: 600px) {
   .about-visitor-grid {
     grid-template-columns: 1fr;
-    grid-template-areas:
-      "visitors"
-      "about"
-      "likes"
-      "dislikes";
+    grid-template-rows: auto;
   }
-}
-/* TEST TEST */
+
+  .about-visitor-grid > section {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+}/* TEST TEST */
 
 
 
